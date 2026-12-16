@@ -72,13 +72,19 @@ btnT3.addEventListener('click', executarTasca3);
 function executarTasca3() {
     let contrasenya = document.getElementById("inT3Pass");
     let longitud = contrasenya.value.length;
-if(contrasenya.value.length < 5) {
-    outT3.textContent = "Contrasenya feble";
-}
-else if (longitud >= 6 && longitud <= 10) {
-    outT3.textContent = "Contrasenya mitjana";
-}
 
+    if (longitud < 6) {
+        outT3.textContent = "Contrasenya feble";
+        contrasenya.style.backgroundColor = "#fee2e2";
+    }
+    else if (longitud >= 6 && longitud <= 10) {
+        outT3.textContent = "Contrasenya mitjana";
+        contrasenya.style.backgroundColor = "#fef08a";
+    }
+    else {
+        outT3.textContent = "Contrasenya forta";
+        contrasenya.style.backgroundColor = "#dcfce7";
+    }
 }
 
 // TASCA 4: Calculadora de descompte en botiga
